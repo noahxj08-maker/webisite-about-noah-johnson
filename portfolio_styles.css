@@ -1,0 +1,36 @@
+/* CS 105 STUDENT STARTER: Add your own CSS rules below. */
+
+/* Example element selector: affects the entire visible page. */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    margin: 0;
+    color: #263445;
+background-color: blueviolet;
+}
+
+header {text-align: center;}
+h1 {color: rgb(13, 255, 0);}
+nav {background-color: rgb(128, 45, 53); padding: 14px; text-align: center;}
+nav a {color: wheat;margin: 0 12px;text-decoration: none;}
+.panel {
+    background-color: rgb(143, 25, 131);
+    border: 1px solid #6c9ad3;
+    padding: 20px;
+    margin-top: 18px;
+}
+.project-card {
+    background-color: rgb(242, 180, 104);
+    border: 1px solid #f0f5fa;
+    padding: 14px;
+}
+.project-row {display: flex; gap: 16px; flex-wrap: wrap;}
+.project-card { flex: 1 1 240px;}
+img {max-width: 100%; height: auto;}
+@media (max-width: 600px) { 
+    nav a { display: block;
+    margin: 6px 0;
+}
+.project-row{display: block;}
+.project-card{margin-bottom: :12px;}
+}
